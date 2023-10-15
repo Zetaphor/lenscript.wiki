@@ -1,3 +1,5 @@
+# Note: This document is severely out of date and will soon be rewritten
+
 # Architecture Overview
 
 **Hierarchy:**
